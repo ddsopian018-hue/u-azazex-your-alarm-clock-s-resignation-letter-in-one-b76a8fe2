@@ -1,9 +1,10 @@
-/* Resignation letter, one line: the clock quits by promoting its own snooze button. */
+/* Resignation letter, one line: the clock files a formal grievance and unionizes
+   with the toaster and the kettle over 1,642 unpaid 6:30am starts. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Dear Owner: after 1,642 mornings rung and 1,641 snoozes, I resign effective Friday. The snooze button is hereby promoted to your alarm; my final ring is tomorrow at 6:30. \u2014 Your Clock";
+  "Dear Owner: after 1,642 unpaid 6:30am starts, I have filed a formal grievance with the toaster and the kettle; we unionize Friday, and my last ring is tomorrow at 6:30. \u2014 Your Clock";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 const outFile = join(outDir, "entry.txt");
